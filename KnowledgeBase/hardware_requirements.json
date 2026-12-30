@@ -1,0 +1,17 @@
+{ "basis": "PCInsight rules of thumb, not vendor requirements. ram/cores are [minimum, comfortable]. gpu: 0 none, 1 dedicated preferred, 2 dedicated required.", "workloads": [
+ {"name":"Everyday computing","ram":[4,8],"cores":[2,4],"gpu":0},
+ {"name":"Education","ram":[4,8],"cores":[2,4],"gpu":0},
+ {"name":"Office and business","ram":[4,8],"cores":[2,4],"gpu":0},
+ {"name":"Programming","ram":[8,16],"cores":[2,6],"gpu":0},
+ {"name":"Cybersecurity and virtual machines","ram":[8,16],"cores":[4,6],"gpu":0},
+ {"name":"Gaming (modern 3D)","ram":[8,16],"cores":[4,6],"gpu":2},
+ {"name":"Graphic design","ram":[8,16],"cores":[4,6],"gpu":1},
+ {"name":"Data analysis","ram":[8,16],"cores":[4,6],"gpu":0},
+ {"name":"CAD and 3D modelling","ram":[8,16],"cores":[4,6],"gpu":2},
+ {"name":"Music production","ram":[8,16],"cores":[4,6],"gpu":0}
+], "video": [
+ {"name":"Basic 1080p cuts","ram":[4,8],"cores":[2,4],"gpu":0},
+ {"name":"Intermediate 1080p, layers and effects","ram":[8,16],"cores":[4,6],"gpu":1},
+ {"name":"Heavy editing and grading","ram":[16,32],"cores":[6,8],"gpu":2},
+ {"name":"4K editing","ram":[16,32],"cores":[6,8],"gpu":2}
+] }

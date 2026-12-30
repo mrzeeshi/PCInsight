@@ -1,0 +1,6 @@
+{ "verified": "2026-12-30", "apps": [
+ { "name": "Premiere Pro 26.0", "minRam": 8, "recRam": 16, "ram4k": 32, "vram": 4, "intelGen": 11, "build": 26100, "source": "https://helpx.adobe.com/fi/premiere-pro/system-requirements/earlier-versions.html" },
+ { "name": "DaVinci Resolve 21", "minRam": 16, "recRam": 32, "ram4k": 32, "vram": 4, "source": "https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964" },
+ { "name": "Filmora (Windows)", "minRam": 8, "recRam": 16, "ram4k": 16, "vram": 2, "intelGen": 6, "source": "https://filmora.wondershare.com/guide/gpu-and-gpu-driver-requirements.html" },
+ { "name": "CapCut desktop", "minRam": 4, "source": "https://www.capcut.com/resource/what-video-editor-can-run-on-a-4gb-ram-laptop" }
+] }
